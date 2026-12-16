@@ -1,0 +1,7 @@
+#define NIS_BLOCK_WIDTH 32
+#define NIS_BLOCK_HEIGHT 24
+#define kPhaseCount  64
+#define kFilterSize  6
+#define kSupportSize 6
+#define NIS_SCALE_INT 1
+#define NIS_SCALE_FLOAT 1.0f

@@ -1,0 +1,1 @@
+#define SHARPNESS 0.0 // 0.0 = disabled; typical range 0.0-1.0
